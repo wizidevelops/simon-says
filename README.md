@@ -54,8 +54,6 @@ To run the project locally:
    git clone https://github.com/wizidevelops/simon-says.git
    ```
 
-````
-
 2. Navigate to the project folder:
 
    ```bash
@@ -84,4 +82,3 @@ Inspired by the classic **Simon** game by Milton Bradley
 ## 📄 License
 
 This project is open source and available under the [MIT License](LICENSE).
-````
